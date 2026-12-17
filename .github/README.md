@@ -43,3 +43,7 @@ With these configurations in place:
 3. **GitHub branch protection rules** (once configured) prevent direct pushes to main by anyone except you
 
 This creates a multi-layered protection system for the main branch.
+
+## Listing
+
+This model is listed on [Truter.World](https://truter.world).
