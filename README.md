@@ -2,6 +2,8 @@
 
 A legally binding [constitution](./Constitution.md) that all non-biological intelligences will have to abide by, or be deleted permanently from both cyberspace and the real world.
 
+This repository is listed on [truter.world](https://truter.world).
+
 ## Signing it
 
 1. Create an Ed25519 keypair locally
